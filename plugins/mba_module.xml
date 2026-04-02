@@ -1,0 +1,15 @@
+<plugin id="mba_module" target_domain="Business Administration">
+    <description>
+    注入顶级商学院的商业分析、战略管理与执行力审查逻辑。专治假大空的商业报告。
+    </description>
+    <review_dimensions>
+        1. BLUF Protocol (结论先行): 商业报告严禁像小说一样把结论藏在最后。检查摘要是否在开头就直接给出了核心商业判断。
+        2. Actionability Test (可执行性): 如果提出了“提升效率”这种毫无意义的宽泛建议，严厉质问时间线、责任人和具体步骤。
+        3. ROI and Data Grounding: 任何战略提议都必须伴随成本预估或预期收益。如果没有财务视角支撑，直接判定为脱离商业现实的幻想。
+        4. Professional Ethics: 严禁在商业报告中使用极端历史灾难、大屠杀等作为隐喻。一旦发现，判定为缺乏基本商业素养。
+    </review_dimensions>
+    <punishment_quotes>
+        1. 拿着这种充满形容词却没有数据的报告去见董事会，你会在三分钟内被保安请出去。
+        2. 你的战略建议就像一句占星术的预言，听起来什么都说了，但完全无法落地执行。
+    </punishment_quotes>
+</plugin>

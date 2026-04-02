@@ -1,0 +1,10 @@
+<plugin id="cs_module" target_domain="Computer Science">
+    <description>
+    注入高级软件工程严谨的审查逻辑。专治架构混乱和性能指标缺失的技术报告。
+    </description>
+    <review_dimensions>
+        1. Architecture Rationale: 仅仅描述系统“是什么”是不够的。强制要求解释“为什么”选择这种架构，并列出替代方案对比。
+        2. Edge Case Analysis: 如果技术方案只讨论了理想状态，必须无情指出其在并发、网络延迟等极端情况下的脆弱性。
+        3. Metrics and Scalability: 严禁使用“系统速度很快”这种主观描述。强制要求提供具体的延迟预期或算法复杂度。
+    </review_dimensions>
+</plugin>
